@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.astro/
+
+# Environment
+.env
+.env.production
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Deployment
+.vercel
+
+# OS
+.DS_Store
+
+# Claude Code artifacts — local AI context, not committed
+CLAUDE.md
+CLAUDE.local.md
+.claude/
